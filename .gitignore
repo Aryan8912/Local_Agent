@@ -1,0 +1,27 @@
+# python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.log
+*.sqlite3
+
+# env
+.env
+.venv/
+venv/
+
+# IDE
+.vscode/
+.idea/
+
+# streamlit cache
+.streamlit/
+
+# logs
+logs/
+*.json
+
+# OS
+.DS_Store
+Thumbs.db
